@@ -1,0 +1,1001 @@
+household_id,settlement_type,years_in_pakistan,household_size,monthly_income_pkr,aid_dependency_ratio,has_internet,female_literacy_rate
+1001,Refugee Village,15,9,140679,0.11,0,65
+1002,Peri-Urban,12,8,34586,0.14,1,67
+1003,Urban Informal,16,5,33937,0.37,1,100
+1004,Urban Informal,24,8,34709,0.15,1,48
+1005,Refugee Village,19,8,35112,0.04,1,45
+1006,Refugee Village,8,7,34047,0.79,0,58
+1007,Refugee Village,21,6,28022,0.23,1,75
+1008,Peri-Urban,17,3,21850,0.22,0,91
+1009,Urban Informal,23,8,96723,0.19,0,92
+1010,Urban Informal,5,4,49962,0.93,1,29
+1011,Refugee Village,22,5,65745,0.12,0,100
+1012,Peri-Urban,16,10,74994,0.52,1,74
+1013,Peri-Urban,6,8,38489,0.75,0,17
+1014,Refugee Village,8,5,14425,0.12,0,72
+1015,Refugee Village,18,9,44868,0.56,1,95
+1016,Refugee Village,12,6,53038,0.17,1,48
+1017,Refugee Village,15,11,36709,0.08,1,76
+1018,Urban Informal,9,7,37582,0.8,1,25
+1019,Urban Informal,13,5,30600,0.41,1,71
+1020,Refugee Village,15,4,40716,0.37,1,100
+1021,Urban Informal,10,4,29524,0.19,0,17
+1022,Refugee Village,16,5,49444,0.29,0,63
+1023,Refugee Village,7,4,30930,0.75,0,79
+1024,Refugee Village,17,6,51048,0.19,1,100
+1025,Urban Informal,23,4,34903,0.2,1,65
+1026,Urban Informal,21,11,23749,0.03,0,81
+1027,Refugee Village,22,4,72911,0.13,1,88
+1028,Urban Informal,7,11,37188,0.84,1,89
+1029,Urban Informal,14,8,39001,0.27,1,100
+1030,Refugee Village,15,3,60859,0.56,0,52
+1031,Urban Informal,21,6,41806,0.25,0,59
+1032,Refugee Village,7,3,26312,0.69,0,47
+1033,Refugee Village,9,8,15451,0.3,0,76
+1034,Peri-Urban,19,6,50231,0.23,1,92
+1035,Peri-Urban,16,5,45376,0.13,1,100
+1036,Peri-Urban,8,5,17216,0.36,0,95
+1037,Refugee Village,18,11,65039,0.32,1,34
+1038,Refugee Village,23,8,42701,0.56,0,42
+1039,Urban Informal,18,11,34378,0.39,0,81
+1040,Urban Informal,20,7,35297,0.14,0,55
+1041,Refugee Village,7,4,18808,0.09,0,7
+1042,Urban Informal,3,10,107185,0.12,1,89
+1043,Refugee Village,18,7,55466,0.34,0,100
+1044,Peri-Urban,10,4,52625,0.74,0,84
+1045,Refugee Village,7,6,29517,0.9,0,51
+1046,Urban Informal,17,11,35758,0.04,0,76
+1047,Refugee Village,14,6,23155,0.31,1,61
+1048,Urban Informal,24,6,42195,0.28,1,100
+1049,Urban Informal,3,4,37608,0.37,1,44
+1050,Refugee Village,12,8,64635,0.33,1,90
+1051,Peri-Urban,13,4,39492,0.4,0,59
+1052,Urban Informal,2,9,34310,0.39,0,21
+1053,Peri-Urban,3,5,36627,0.49,1,52
+1054,Peri-Urban,5,5,25310,0.77,0,58
+1055,Urban Informal,11,7,58810,0.1,0,94
+1056,Peri-Urban,8,5,29796,0.68,0,82
+1057,Refugee Village,23,4,58105,0.25,1,76
+1058,Refugee Village,23,11,36808,0.31,1,100
+1059,Refugee Village,12,4,35029,0.52,1,100
+1060,Refugee Village,7,4,17883,0.85,0,30
+1061,Refugee Village,15,10,36462,0.47,1,62
+1062,Refugee Village,24,11,29964,0.31,0,100
+1063,Peri-Urban,17,9,48811,0.43,1,65
+1064,Refugee Village,4,5,17581,0.89,0,18
+1065,Refugee Village,22,11,90162,0.5,0,100
+1066,Urban Informal,13,5,49751,0.25,1,85
+1067,Refugee Village,18,7,33198,0.55,0,100
+1068,Peri-Urban,1,11,32947,0.33,0,37
+1069,Refugee Village,16,5,68033,0.43,1,89
+1070,Peri-Urban,13,9,69649,0.18,0,61
+1071,Urban Informal,10,3,40140,0.17,1,10
+1072,Refugee Village,12,6,28373,0.49,1,61
+1073,Refugee Village,2,6,16762,0.74,0,13
+1074,Peri-Urban,23,9,31240,0.49,1,49
+1075,Urban Informal,3,10,37216,0.43,0,21
+1076,Urban Informal,10,3,45614,0.42,1,18
+1077,Urban Informal,2,7,35401,0.51,0,35
+1078,Refugee Village,23,9,45670,0.35,1,100
+1079,Refugee Village,13,6,80575,0.34,1,100
+1080,Refugee Village,13,6,39266,0.33,1,69
+1081,Peri-Urban,18,6,40171,0.23,1,100
+1082,Urban Informal,3,8,32884,0.5,1,28
+1083,Refugee Village,7,9,74060,0.28,0,50
+1084,Refugee Village,14,4,36960,0.54,0,87
+1085,Refugee Village,20,7,88014,0.51,0,51
+1086,Refugee Village,17,6,66025,0.21,1,100
+1087,Urban Informal,21,5,37807,0.43,1,63
+1088,Urban Informal,12,9,41315,0.34,0,76
+1089,Peri-Urban,16,8,71503,0.21,0,84
+1090,Urban Informal,24,9,52322,0.56,1,74
+1091,Refugee Village,12,7,86039,0.04,0,55
+1092,Urban Informal,15,8,98605,0.17,1,84
+1093,Urban Informal,10,7,24074,0.52,1,7
+1094,Urban Informal,7,9,22421,0.52,0,70
+1095,Urban Informal,20,4,82374,0.35,0,89
+1096,Urban Informal,5,7,36735,0.73,0,60
+1097,Urban Informal,1,8,24795,0.63,0,47
+1098,Urban Informal,17,8,28548,0.35,1,71
+1099,Refugee Village,3,7,14572,0.79,0,10
+1100,Refugee Village,13,9,83395,0.23,0,93
+1101,Refugee Village,14,10,66780,0.16,1,96
+1102,Urban Informal,24,9,56150,0.17,0,87
+1103,Refugee Village,18,7,27594,0.33,1,100
+1104,Urban Informal,4,3,21646,0.61,0,32
+1105,Peri-Urban,18,7,72920,0.19,1,56
+1106,Refugee Village,5,4,16441,0.26,0,90
+1107,Urban Informal,16,7,32673,0.54,1,80
+1108,Urban Informal,1,7,36142,0.5,0,54
+1109,Refugee Village,21,4,56118,0.36,1,88
+1110,Refugee Village,14,7,86534,0.53,1,47
+1111,Refugee Village,15,6,26996,0.46,0,61
+1112,Refugee Village,9,3,26192,0.58,1,95
+1113,Peri-Urban,15,5,49566,0.04,1,80
+1114,Peri-Urban,17,3,193471,0.45,0,54
+1115,Urban Informal,24,7,26002,0.41,1,100
+1116,Peri-Urban,4,6,34651,0.39,0,44
+1117,Peri-Urban,12,9,35343,0.44,0,77
+1118,Refugee Village,5,7,56188,0.51,0,28
+1119,Peri-Urban,5,6,26216,0.68,0,80
+1120,Urban Informal,11,4,37553,0.53,0,100
+1121,Peri-Urban,6,6,34138,0.39,1,67
+1122,Peri-Urban,7,4,44407,0.69,1,85
+1123,Refugee Village,24,10,31393,0.29,0,88
+1124,Refugee Village,14,5,67485,0.4,1,49
+1125,Refugee Village,24,11,28062,0.44,1,94
+1126,Urban Informal,11,6,50056,0.05,1,64
+1127,Peri-Urban,13,8,43144,0.38,0,100
+1128,Peri-Urban,2,7,31144,0.44,0,35
+1129,Refugee Village,7,3,22205,0.65,0,12
+1130,Urban Informal,20,11,71319,0.28,0,67
+1131,Urban Informal,4,3,34306,0.47,0,32
+1132,Refugee Village,8,10,34952,0.16,0,35
+1133,Refugee Village,20,11,69725,0.37,1,87
+1134,Refugee Village,22,11,62861,0.18,1,51
+1135,Peri-Urban,21,3,36955,0.49,0,94
+1136,Refugee Village,19,4,31491,0.53,1,39
+1137,Urban Informal,13,3,78866,0.57,1,81
+1138,Urban Informal,14,4,26194,0.46,1,100
+1139,Refugee Village,10,10,41391,0.73,1,66
+1140,Peri-Urban,11,7,106730,0.14,1,71
+1141,Peri-Urban,2,9,47971,0.45,0,61
+1142,Refugee Village,9,4,37218,0.47,0,32
+1143,Urban Informal,17,10,37943,0.45,1,39
+1144,Refugee Village,3,8,21705,0.89,0,31
+1145,Refugee Village,24,10,35708,0.13,1,35
+1146,Refugee Village,6,3,12967,0.88,0,91
+1147,Urban Informal,5,3,36182,0.68,0,24
+1148,Urban Informal,5,9,50133,0.6,0,76
+1149,Refugee Village,22,10,54758,0.14,0,100
+1150,Refugee Village,15,5,51105,0.06,1,61
+1151,Peri-Urban,23,7,35170,0.34,1,85
+1152,Refugee Village,17,3,50732,0.38,0,48
+1153,Refugee Village,9,9,18092,0.24,1,49
+1154,Urban Informal,3,7,36824,0.46,0,50
+1155,Peri-Urban,20,10,63001,0.49,1,100
+1156,Refugee Village,17,10,49699,0.48,1,100
+1157,Urban Informal,10,11,77404,0.88,1,25
+1158,Urban Informal,3,9,25956,0.62,1,40
+1159,Refugee Village,18,3,52117,0.2,1,96
+1160,Urban Informal,18,5,42713,0.43,0,44
+1161,Refugee Village,17,10,79014,0.26,1,100
+1162,Urban Informal,24,5,35044,0.08,1,76
+1163,Urban Informal,3,10,33928,0.37,0,51
+1164,Urban Informal,3,3,29721,0.35,0,53
+1165,Refugee Village,6,7,12936,0.31,0,49
+1166,Peri-Urban,13,6,37190,0.21,0,100
+1167,Refugee Village,24,7,66691,0.19,1,100
+1168,Refugee Village,15,10,47998,0.05,1,57
+1169,Refugee Village,9,6,18840,0.62,0,5
+1170,Urban Informal,4,6,31157,0.63,0,27
+1171,Urban Informal,14,5,23466,0.38,1,100
+1172,Refugee Village,5,9,54807,0.22,0,10
+1173,Urban Informal,2,5,22367,0.52,1,21
+1174,Refugee Village,11,5,23548,0.37,0,64
+1175,Urban Informal,9,7,22608,0.59,0,28
+1176,Refugee Village,24,7,44195,0.31,1,100
+1177,Urban Informal,3,8,26696,0.4,1,51
+1178,Refugee Village,9,10,24580,0.87,1,90
+1179,Peri-Urban,3,8,44460,0.53,1,61
+1180,Refugee Village,2,3,14614,0.87,1,18
+1181,Refugee Village,12,10,55511,0.4,1,48
+1182,Refugee Village,10,10,17558,0.54,0,54
+1183,Peri-Urban,9,11,34590,0.36,0,67
+1184,Peri-Urban,15,11,47696,0.26,1,56
+1185,Refugee Village,8,4,30469,0.77,1,52
+1186,Urban Informal,5,4,35929,0.3,1,47
+1187,Peri-Urban,11,5,44924,0.11,1,27
+1188,Urban Informal,2,3,25190,0.43,1,47
+1189,Urban Informal,24,6,57403,0.49,1,73
+1190,Refugee Village,15,6,37598,0.08,0,89
+1191,Refugee Village,6,11,50952,0.94,0,51
+1192,Peri-Urban,8,11,32499,0.54,0,51
+1193,Peri-Urban,5,11,19570,0.94,0,15
+1194,Urban Informal,16,9,28978,0.54,1,78
+1195,Refugee Village,18,4,39090,0.28,0,82
+1196,Refugee Village,6,7,62537,0.23,0,71
+1197,Urban Informal,5,6,39243,0.2,0,81
+1198,Peri-Urban,16,10,93751,0.16,1,79
+1199,Peri-Urban,13,4,44800,0.41,0,40
+1200,Urban Informal,5,8,26108,0.3,1,26
+1201,Urban Informal,13,7,36670,0.22,1,42
+1202,Refugee Village,17,4,44852,0.27,1,31
+1203,Refugee Village,18,3,44545,0.52,1,69
+1204,Peri-Urban,8,10,113778,0.22,0,26
+1205,Urban Informal,13,4,30520,0.03,0,51
+1206,Refugee Village,19,9,41475,0.06,0,28
+1207,Refugee Village,3,11,18050,0.74,0,22
+1208,Urban Informal,24,11,53978,0.38,0,49
+1209,Refugee Village,8,10,30126,0.3,1,20
+1210,Refugee Village,2,11,14325,0.71,0,20
+1211,Urban Informal,8,4,17046,0.31,0,51
+1212,Urban Informal,13,8,48568,0.09,1,45
+1213,Urban Informal,13,6,58136,0.54,0,66
+1214,Refugee Village,1,6,17740,0.68,0,27
+1215,Urban Informal,6,7,53328,0.47,0,22
+1216,Refugee Village,24,5,32615,0.5,0,27
+1217,Refugee Village,19,3,31589,0.16,0,84
+1218,Urban Informal,16,10,114495,0.42,1,100
+1219,Urban Informal,8,7,28482,0.82,0,25
+1220,Peri-Urban,1,5,36959,0.39,0,45
+1221,Urban Informal,16,9,40564,0.44,0,100
+1222,Urban Informal,9,9,34649,0.32,1,30
+1223,Refugee Village,13,3,69274,0.19,0,44
+1224,Refugee Village,11,11,85653,0.09,0,100
+1225,Refugee Village,13,4,40225,0.27,1,100
+1226,Refugee Village,21,7,53729,0.43,1,65
+1227,Peri-Urban,10,7,29026,0.9,0,49
+1228,Refugee Village,4,10,14358,0.82,0,17
+1229,Peri-Urban,6,10,37766,0.83,0,12
+1230,Urban Informal,7,9,37772,0.79,1,57
+1231,Urban Informal,5,9,70695,0.21,0,14
+1232,Urban Informal,11,8,35734,0.29,1,84
+1233,Urban Informal,13,8,31513,0.1,1,100
+1234,Urban Informal,19,11,32256,0.4,1,100
+1235,Refugee Village,23,8,35837,0.54,1,62
+1236,Urban Informal,10,4,19907,0.17,0,61
+1237,Refugee Village,10,4,43496,0.71,1,48
+1238,Refugee Village,11,7,34814,0.37,1,100
+1239,Urban Informal,21,6,87516,0.35,1,53
+1240,Refugee Village,7,4,84124,0.4,1,5
+1241,Peri-Urban,18,5,51189,0.22,1,50
+1242,Peri-Urban,4,9,36297,0.34,1,39
+1243,Peri-Urban,2,10,34694,0.53,0,41
+1244,Refugee Village,14,8,40794,0.04,1,95
+1245,Refugee Village,13,7,28144,0.34,1,95
+1246,Peri-Urban,12,3,39328,0.09,1,59
+1247,Urban Informal,7,10,30105,0.84,1,46
+1248,Peri-Urban,2,5,43835,0.42,1,53
+1249,Peri-Urban,13,8,36055,0.41,1,100
+1250,Peri-Urban,14,5,83298,0.25,0,100
+1251,Refugee Village,17,9,60227,0.33,0,100
+1252,Refugee Village,9,9,15241,0.9,0,83
+1253,Peri-Urban,17,11,141853,0.07,1,49
+1254,Refugee Village,8,7,28481,0.28,0,9
+1255,Refugee Village,2,10,17777,0.66,0,13
+1256,Urban Informal,24,10,54214,0.08,0,100
+1257,Peri-Urban,13,3,22684,0.07,1,46
+1258,Urban Informal,3,7,100455,0.15,1,94
+1259,Urban Informal,16,5,36925,0.08,0,100
+1260,Refugee Village,6,3,23484,0.58,0,12
+1261,Urban Informal,19,6,94654,0.15,0,80
+1262,Peri-Urban,7,10,28264,0.86,0,66
+1263,Refugee Village,10,5,17441,0.76,1,26
+1264,Urban Informal,9,4,25513,0.68,1,13
+1265,Peri-Urban,2,11,47257,0.3,0,63
+1266,Urban Informal,15,7,37852,0.5,1,80
+1267,Urban Informal,5,9,17296,0.25,1,94
+1268,Urban Informal,22,4,29659,0.5,1,60
+1269,Refugee Village,4,11,19906,0.64,0,22
+1270,Refugee Village,20,11,71683,0.43,1,86
+1271,Peri-Urban,4,6,31346,0.24,0,49
+1272,Peri-Urban,18,6,39443,0.16,0,43
+1273,Peri-Urban,4,8,47532,0.49,1,69
+1274,Peri-Urban,17,8,36755,0.46,0,50
+1275,Urban Informal,12,3,91437,0.05,1,43
+1276,Urban Informal,22,11,99885,0.45,1,50
+1277,Urban Informal,17,4,42647,0.16,1,63
+1278,Urban Informal,10,7,54364,0.18,0,43
+1279,Urban Informal,22,11,55812,0.09,1,68
+1280,Urban Informal,1,6,27062,0.65,0,29
+1281,Peri-Urban,22,5,36817,0.31,1,100
+1282,Refugee Village,24,9,47812,0.15,1,38
+1283,Refugee Village,18,8,56032,0.56,1,28
+1284,Refugee Village,18,10,93555,0.34,0,24
+1285,Urban Informal,14,5,59040,0.1,1,47
+1286,Refugee Village,15,7,75057,0.4,1,86
+1287,Urban Informal,12,6,47734,0.52,0,87
+1288,Urban Informal,4,6,24331,0.6,1,23
+1289,Refugee Village,3,6,15721,0.68,0,32
+1290,Urban Informal,20,10,45644,0.52,1,54
+1291,Refugee Village,12,8,52676,0.46,0,80
+1292,Refugee Village,7,5,47936,0.19,1,11
+1293,Peri-Urban,11,7,30772,0.06,1,85
+1294,Refugee Village,1,8,15349,0.62,1,25
+1295,Refugee Village,6,7,16309,0.19,0,37
+1296,Urban Informal,15,8,49329,0.48,0,98
+1297,Urban Informal,15,10,72035,0.22,1,81
+1298,Refugee Village,19,9,41762,0.52,0,37
+1299,Urban Informal,11,7,38852,0.34,1,79
+1300,Refugee Village,23,8,36232,0.13,1,47
+1301,Refugee Village,2,6,17696,0.81,0,25
+1302,Urban Informal,14,11,29485,0.34,1,86
+1303,Urban Informal,2,6,31880,0.52,1,54
+1304,Urban Informal,4,3,36246,0.53,0,29
+1305,Urban Informal,17,9,125886,0.18,1,79
+1306,Peri-Urban,3,9,39340,0.33,1,46
+1307,Urban Informal,13,6,36801,0.04,1,100
+1308,Refugee Village,9,5,27816,0.66,0,69
+1309,Urban Informal,7,10,26452,0.12,1,27
+1310,Refugee Village,15,7,55229,0.26,1,100
+1311,Urban Informal,23,9,33827,0.35,0,37
+1312,Refugee Village,11,6,37408,0.53,0,86
+1313,Refugee Village,20,6,31552,0.2,0,37
+1314,Peri-Urban,2,10,28244,0.43,1,64
+1315,Peri-Urban,15,10,29688,0.38,0,45
+1316,Urban Informal,14,4,41729,0.37,1,68
+1317,Urban Informal,20,4,142634,0.21,0,61
+1318,Refugee Village,22,5,43356,0.53,1,54
+1319,Refugee Village,11,5,39750,0.49,1,88
+1320,Refugee Village,3,3,17896,0.78,0,14
+1321,Urban Informal,17,5,62100,0.16,1,100
+1322,Urban Informal,12,8,83039,0.31,1,40
+1323,Urban Informal,24,10,75394,0.45,1,85
+1324,Refugee Village,21,8,106108,0.05,0,99
+1325,Peri-Urban,15,7,20977,0.4,0,63
+1326,Urban Informal,16,6,68318,0.38,1,22
+1327,Urban Informal,5,5,42654,0.26,0,67
+1328,Urban Informal,20,6,39244,0.4,1,100
+1329,Urban Informal,6,9,80879,0.9,1,62
+1330,Refugee Village,19,3,37936,0.05,1,63
+1331,Refugee Village,5,9,37036,0.34,1,52
+1332,Urban Informal,3,3,80931,0.12,0,90
+1333,Refugee Village,1,4,73418,0.13,1,85
+1334,Refugee Village,6,6,39939,0.92,0,72
+1335,Refugee Village,15,3,54333,0.27,1,46
+1336,Refugee Village,2,11,23788,0.69,0,25
+1337,Peri-Urban,3,8,30625,0.36,0,54
+1338,Urban Informal,17,3,68209,0.32,1,100
+1339,Urban Informal,24,3,37351,0.18,1,67
+1340,Refugee Village,12,8,41631,0.15,0,43
+1341,Urban Informal,18,6,87362,0.19,1,55
+1342,Urban Informal,15,6,73697,0.33,1,66
+1343,Refugee Village,12,8,41719,0.05,0,45
+1344,Urban Informal,16,9,65855,0.52,0,90
+1345,Refugee Village,8,11,50115,0.19,0,59
+1346,Urban Informal,14,7,80216,0.15,1,100
+1347,Urban Informal,17,11,49711,0.31,1,44
+1348,Refugee Village,21,6,30480,0.41,0,72
+1349,Refugee Village,8,4,18485,0.14,1,10
+1350,Urban Informal,15,5,29818,0.2,1,100
+1351,Urban Informal,14,3,47748,0.55,0,33
+1352,Peri-Urban,18,8,35967,0.17,1,100
+1353,Urban Informal,20,8,58545,0.2,0,95
+1354,Refugee Village,7,3,21968,0.8,0,51
+1355,Refugee Village,3,5,23819,0.89,0,25
+1356,Urban Informal,12,7,80081,0.28,1,45
+1357,Refugee Village,21,5,46869,0.23,1,68
+1358,Urban Informal,24,5,23756,0.2,1,100
+1359,Peri-Urban,3,5,31849,0.27,0,37
+1360,Urban Informal,20,7,36240,0.08,0,41
+1361,Refugee Village,14,7,63885,0.2,1,82
+1362,Urban Informal,15,6,58539,0.05,1,100
+1363,Urban Informal,14,3,37088,0.45,1,80
+1364,Urban Informal,7,7,50318,0.41,0,12
+1365,Peri-Urban,17,7,51473,0.27,1,62
+1366,Refugee Village,12,6,46975,0.51,1,48
+1367,Peri-Urban,20,8,31995,0.38,1,96
+1368,Peri-Urban,4,6,37597,0.41,0,43
+1369,Refugee Village,9,9,70823,0.9,0,49
+1370,Refugee Village,6,9,22940,0.26,1,89
+1371,Refugee Village,16,4,40412,0.09,0,89
+1372,Refugee Village,22,5,41007,0.44,0,100
+1373,Refugee Village,22,3,44249,0.3,1,79
+1374,Urban Informal,21,10,30764,0.26,0,50
+1375,Refugee Village,21,11,43973,0.16,1,100
+1376,Refugee Village,2,6,70447,0.2,1,96
+1377,Peri-Urban,24,8,40006,0.18,1,36
+1378,Refugee Village,8,11,17007,0.86,1,32
+1379,Peri-Urban,11,8,34864,0.14,1,32
+1380,Refugee Village,13,11,42750,0.51,0,83
+1381,Refugee Village,17,6,75530,0.33,0,100
+1382,Urban Informal,8,10,13172,0.8,0,89
+1383,Urban Informal,21,11,26263,0.41,1,100
+1384,Peri-Urban,18,6,39766,0.41,1,38
+1385,Urban Informal,18,7,52693,0.2,1,59
+1386,Peri-Urban,14,10,56394,0.16,0,38
+1387,Refugee Village,15,8,44847,0.14,0,100
+1388,Refugee Village,6,9,43311,0.82,1,37
+1389,Urban Informal,11,5,48126,0.47,0,87
+1390,Peri-Urban,13,9,74527,0.27,1,100
+1391,Peri-Urban,1,10,35737,0.22,0,60
+1392,Urban Informal,6,8,18411,0.39,0,33
+1393,Refugee Village,9,11,18967,0.61,0,92
+1394,Urban Informal,8,8,14946,0.46,0,92
+1395,Refugee Village,11,11,39477,0.45,0,68
+1396,Peri-Urban,22,6,202511,0.57,0,81
+1397,Peri-Urban,19,10,44542,0.13,0,100
+1398,Urban Informal,24,6,32481,0.28,0,27
+1399,Urban Informal,9,4,43625,0.44,0,42
+1400,Urban Informal,17,11,43333,0.19,1,50
+1401,Refugee Village,12,7,36826,0.14,1,69
+1402,Peri-Urban,14,6,43153,0.07,0,32
+1403,Urban Informal,15,4,36312,0.51,0,64
+1404,Peri-Urban,16,3,63929,0.26,0,48
+1405,Refugee Village,22,9,22794,0.3,0,69
+1406,Peri-Urban,22,8,31215,0.53,0,100
+1407,Refugee Village,20,4,49291,0.45,1,97
+1408,Refugee Village,1,10,17808,0.83,0,16
+1409,Peri-Urban,10,6,33780,0.56,0,62
+1410,Refugee Village,8,10,26465,0.45,0,9
+1411,Refugee Village,18,9,30436,0.46,0,59
+1412,Peri-Urban,1,7,42024,0.34,1,36
+1413,Peri-Urban,2,10,40000,0.39,1,57
+1414,Urban Informal,1,11,33320,0.69,1,33
+1415,Urban Informal,1,7,27036,0.43,1,31
+1416,Urban Informal,9,7,45384,0.1,0,32
+1417,Refugee Village,13,4,47831,0.11,0,64
+1418,Refugee Village,1,7,19246,0.88,1,31
+1419,Urban Informal,13,5,103587,0.07,1,100
+1420,Urban Informal,20,9,48289,0.16,1,64
+1421,Urban Informal,22,7,39071,0.48,1,100
+1422,Urban Informal,7,10,16371,0.9,0,64
+1423,Refugee Village,2,3,22384,0.72,0,9
+1424,Urban Informal,6,5,47798,0.29,0,8
+1425,Refugee Village,7,5,14863,0.3,0,16
+1426,Urban Informal,14,11,23196,0.18,1,100
+1427,Urban Informal,18,7,76379,0.05,1,100
+1428,Peri-Urban,15,11,29332,0.53,1,87
+1429,Refugee Village,2,11,17845,0.75,0,15
+1430,Refugee Village,10,3,13172,0.43,0,15
+1431,Refugee Village,23,4,33637,0.04,0,100
+1432,Urban Informal,12,7,37977,0.49,1,56
+1433,Urban Informal,17,6,52721,0.43,0,90
+1434,Refugee Village,8,11,15765,0.9,0,8
+1435,Refugee Village,11,9,38714,0.45,1,45
+1436,Urban Informal,3,8,24677,0.63,0,36
+1437,Refugee Village,6,9,36461,0.27,0,67
+1438,Peri-Urban,9,3,24573,0.68,0,36
+1439,Urban Informal,6,3,29533,0.38,0,24
+1440,Refugee Village,9,10,20226,0.56,1,78
+1441,Refugee Village,7,4,26492,0.06,0,25
+1442,Peri-Urban,9,11,27544,0.11,1,54
+1443,Refugee Village,18,9,32607,0.32,1,100
+1444,Refugee Village,12,8,87669,0.34,1,41
+1445,Peri-Urban,8,3,12356,0.73,1,90
+1446,Peri-Urban,8,3,45529,0.17,1,21
+1447,Peri-Urban,18,4,28089,0.31,1,72
+1448,Urban Informal,20,8,55571,0.14,1,78
+1449,Refugee Village,15,8,45202,0.08,1,100
+1450,Refugee Village,7,4,52772,0.42,0,30
+1451,Urban Informal,11,3,37169,0.12,1,67
+1452,Urban Informal,20,7,44421,0.15,1,100
+1453,Urban Informal,16,7,35553,0.2,1,77
+1454,Peri-Urban,4,4,36333,0.35,0,57
+1455,Refugee Village,6,8,28812,0.13,1,28
+1456,Urban Informal,22,11,37789,0.08,1,83
+1457,Refugee Village,3,4,16577,0.9,0,27
+1458,Urban Informal,9,4,20126,0.1,0,9
+1459,Refugee Village,10,5,26482,0.61,1,59
+1460,Refugee Village,14,9,23263,0.19,1,54
+1461,Refugee Village,11,8,98552,0.18,1,100
+1462,Urban Informal,18,10,59476,0.21,0,100
+1463,Urban Informal,22,10,99622,0.39,1,92
+1464,Urban Informal,12,8,28116,0.5,1,97
+1465,Peri-Urban,23,5,71054,0.44,1,88
+1466,Refugee Village,12,5,58371,0.42,1,36
+1467,Refugee Village,13,3,48088,0.29,1,89
+1468,Peri-Urban,13,9,55846,0.4,0,48
+1469,Refugee Village,19,7,37954,0.33,0,62
+1470,Peri-Urban,19,6,61806,0.14,0,100
+1471,Refugee Village,23,6,47364,0.14,0,92
+1472,Peri-Urban,14,6,31393,0.19,1,100
+1473,Refugee Village,4,8,79773,0.16,1,85
+1474,Peri-Urban,13,10,83197,0.32,1,80
+1475,Urban Informal,8,10,53836,0.71,1,13
+1476,Peri-Urban,23,7,115053,0.22,1,95
+1477,Refugee Village,21,8,55620,0.25,1,100
+1478,Urban Informal,23,6,32456,0.1,0,88
+1479,Peri-Urban,19,11,31254,0.12,0,58
+1480,Urban Informal,12,10,24597,0.47,1,38
+1481,Urban Informal,18,3,21632,0.35,0,38
+1482,Urban Informal,6,4,22899,0.35,1,61
+1483,Urban Informal,18,11,29186,0.46,0,100
+1484,Urban Informal,19,10,48299,0.16,1,61
+1485,Urban Informal,22,5,89115,0.56,0,96
+1486,Peri-Urban,5,10,24387,0.36,0,83
+1487,Refugee Village,24,3,66915,0.21,1,91
+1488,Refugee Village,9,6,32463,0.33,1,65
+1489,Peri-Urban,3,5,45276,0.46,1,55
+1490,Peri-Urban,10,8,21676,0.15,1,28
+1491,Urban Informal,19,9,25703,0.38,0,53
+1492,Urban Informal,3,6,27972,0.42,0,35
+1493,Refugee Village,22,9,47320,0.46,0,100
+1494,Refugee Village,15,11,34671,0.11,0,100
+1495,Urban Informal,1,4,35329,0.42,0,54
+1496,Refugee Village,7,5,22567,0.15,0,12
+1497,Urban Informal,12,7,117723,0.05,0,81
+1498,Refugee Village,17,5,57985,0.38,1,51
+1499,Peri-Urban,21,10,60442,0.32,1,39
+1500,Peri-Urban,24,10,28040,0.07,1,99
+1501,Urban Informal,20,10,66298,0.05,1,100
+1502,Urban Informal,5,11,45844,0.94,0,86
+1503,Refugee Village,4,6,18234,0.74,0,18
+1504,Peri-Urban,12,7,125768,0.27,1,43
+1505,Urban Informal,20,7,44797,0.3,1,67
+1506,Refugee Village,24,10,90139,0.1,0,70
+1507,Peri-Urban,18,9,84940,0.12,1,100
+1508,Peri-Urban,17,11,32755,0.22,1,92
+1509,Peri-Urban,19,10,47566,0.44,1,70
+1510,Urban Informal,9,4,95089,0.51,0,43
+1511,Urban Informal,4,6,24264,0.59,1,21
+1512,Urban Informal,21,8,39567,0.56,1,50
+1513,Peri-Urban,2,4,35310,0.49,0,50
+1514,Peri-Urban,4,9,30399,0.47,0,43
+1515,Refugee Village,2,5,22672,0.73,0,33
+1516,Refugee Village,15,5,42813,0.37,0,99
+1517,Refugee Village,2,4,20592,0.65,1,14
+1518,Peri-Urban,4,10,32640,0.21,0,47
+1519,Peri-Urban,6,8,13692,0.63,0,22
+1520,Refugee Village,7,3,32462,0.07,1,48
+1521,Urban Informal,10,3,28000,0.44,1,38
+1522,Refugee Village,19,9,59900,0.18,0,74
+1523,Peri-Urban,19,10,53593,0.1,1,77
+1524,Peri-Urban,22,7,51914,0.08,0,91
+1525,Peri-Urban,12,7,50082,0.35,0,96
+1526,Urban Informal,3,6,23133,0.49,1,30
+1527,Urban Informal,13,8,51906,0.17,0,98
+1528,Refugee Village,18,8,39855,0.28,0,63
+1529,Refugee Village,8,5,69139,0.49,0,10
+1530,Peri-Urban,21,11,35326,0.14,0,72
+1531,Peri-Urban,15,9,39344,0.38,1,85
+1532,Peri-Urban,1,3,47344,0.27,0,62
+1533,Peri-Urban,3,9,38391,0.39,0,61
+1534,Urban Informal,8,7,14125,0.59,1,88
+1535,Urban Informal,4,7,31612,0.68,1,22
+1536,Peri-Urban,16,4,50414,0.06,1,86
+1537,Peri-Urban,23,6,59166,0.19,1,76
+1538,Refugee Village,10,8,22278,0.13,1,55
+1539,Urban Informal,12,9,50488,0.55,0,100
+1540,Refugee Village,14,7,35024,0.1,0,95
+1541,Peri-Urban,14,11,58470,0.11,1,37
+1542,Urban Informal,2,5,37849,0.38,0,48
+1543,Refugee Village,23,3,53178,0.54,1,38
+1544,Urban Informal,5,6,18315,0.74,1,45
+1545,Urban Informal,5,11,12044,0.05,0,24
+1546,Refugee Village,6,6,16207,0.05,0,67
+1547,Refugee Village,13,4,26851,0.23,1,100
+1548,Urban Informal,9,7,25115,0.18,0,31
+1549,Urban Informal,22,5,53623,0.04,1,38
+1550,Urban Informal,15,11,40961,0.28,0,61
+1551,Urban Informal,14,6,91639,0.54,1,88
+1552,Peri-Urban,24,8,21656,0.2,1,56
+1553,Urban Informal,7,4,44554,0.65,1,30
+1554,Urban Informal,20,8,53994,0.38,0,50
+1555,Peri-Urban,2,5,45853,0.53,0,51
+1556,Urban Informal,7,11,13139,0.64,1,30
+1557,Refugee Village,6,4,33724,0.24,0,71
+1558,Refugee Village,17,11,32294,0.1,1,49
+1559,Urban Informal,2,7,34158,0.53,0,37
+1560,Urban Informal,3,10,29735,0.67,1,39
+1561,Urban Informal,5,4,73767,0.95,0,49
+1562,Refugee Village,5,8,17479,0.22,0,31
+1563,Refugee Village,1,5,22128,0.85,1,13
+1564,Refugee Village,8,7,33128,0.42,1,90
+1565,Refugee Village,12,10,63691,0.1,1,100
+1566,Urban Informal,24,3,35156,0.05,0,86
+1567,Refugee Village,4,7,15075,0.88,0,17
+1568,Urban Informal,13,5,48094,0.47,0,100
+1569,Peri-Urban,23,6,51234,0.49,0,93
+1570,Refugee Village,15,4,32955,0.29,1,57
+1571,Urban Informal,11,11,85035,0.45,0,94
+1572,Urban Informal,10,5,13937,0.66,0,44
+1573,Refugee Village,3,4,16513,0.84,0,12
+1574,Urban Informal,22,11,66171,0.29,0,63
+1575,Peri-Urban,14,9,70183,0.37,0,44
+1576,Peri-Urban,16,8,39315,0.46,1,70
+1577,Refugee Village,10,3,24692,0.41,0,26
+1578,Peri-Urban,10,7,134964,0.78,0,16
+1579,Urban Informal,12,5,37416,0.35,1,40
+1580,Refugee Village,9,3,29414,0.2,1,57
+1581,Urban Informal,1,6,21689,0.67,0,33
+1582,Peri-Urban,5,4,38551,0.38,0,34
+1583,Urban Informal,20,4,33100,0.32,1,25
+1584,Refugee Village,8,5,35348,0.81,0,16
+1585,Urban Informal,11,10,58716,0.1,0,100
+1586,Refugee Village,12,10,35036,0.46,1,72
+1587,Refugee Village,1,9,72960,0.15,1,79
+1588,Refugee Village,22,8,33409,0.11,1,25
+1589,Refugee Village,20,11,44394,0.49,1,91
+1590,Refugee Village,11,6,21375,0.56,1,73
+1591,Refugee Village,5,3,13766,0.7,0,23
+1592,Urban Informal,15,10,73333,0.46,1,52
+1593,Refugee Village,5,9,21642,0.94,0,40
+1594,Refugee Village,12,9,37711,0.35,1,100
+1595,Peri-Urban,5,5,17335,0.33,0,83
+1596,Urban Informal,17,6,42684,0.48,0,85
+1597,Urban Informal,17,11,49259,0.36,1,100
+1598,Refugee Village,24,8,40817,0.34,1,30
+1599,Refugee Village,12,7,30932,0.17,1,88
+1600,Refugee Village,24,5,83406,0.44,1,100
+1601,Refugee Village,15,11,43573,0.07,1,42
+1602,Refugee Village,15,7,39067,0.53,0,100
+1603,Refugee Village,6,7,19328,0.34,1,23
+1604,Refugee Village,12,6,57024,0.1,0,57
+1605,Refugee Village,20,6,37853,0.27,1,88
+1606,Urban Informal,18,3,41825,0.05,1,91
+1607,Refugee Village,14,9,29047,0.4,0,94
+1608,Refugee Village,2,11,20861,0.58,0,8
+1609,Urban Informal,9,5,19581,0.8,0,81
+1610,Urban Informal,5,4,44404,0.16,1,53
+1611,Refugee Village,20,5,34916,0.1,0,66
+1612,Urban Informal,1,3,29763,0.4,0,53
+1613,Urban Informal,23,8,60241,0.53,1,91
+1614,Refugee Village,3,9,22990,0.77,0,9
+1615,Peri-Urban,6,4,56086,0.5,0,73
+1616,Peri-Urban,5,10,66298,0.34,0,14
+1617,Refugee Village,21,8,65515,0.51,1,39
+1618,Refugee Village,5,6,12783,0.63,1,41
+1619,Peri-Urban,1,7,38892,0.49,0,35
+1620,Urban Informal,17,10,39027,0.19,1,47
+1621,Refugee Village,19,5,79378,0.51,1,83
+1622,Refugee Village,14,5,52028,0.04,1,60
+1623,Refugee Village,12,6,70802,0.2,1,91
+1624,Urban Informal,10,3,27224,0.55,0,50
+1625,Urban Informal,20,11,37611,0.11,1,97
+1626,Refugee Village,21,10,36101,0.08,1,56
+1627,Urban Informal,18,10,69871,0.47,1,100
+1628,Urban Informal,24,8,36052,0.51,1,100
+1629,Refugee Village,11,9,48227,0.47,1,100
+1630,Refugee Village,2,8,14604,0.57,0,31
+1631,Urban Informal,18,11,49435,0.33,1,100
+1632,Peri-Urban,7,5,16939,0.78,1,6
+1633,Urban Informal,24,5,51961,0.24,0,90
+1634,Urban Informal,15,5,47596,0.39,0,100
+1635,Refugee Village,11,5,49782,0.56,0,26
+1636,Urban Informal,18,11,23297,0.15,0,67
+1637,Urban Informal,23,6,31154,0.24,0,48
+1638,Refugee Village,12,9,34899,0.29,0,81
+1639,Refugee Village,6,11,39458,0.17,0,63
+1640,Refugee Village,20,9,30088,0.07,1,64
+1641,Refugee Village,23,11,35450,0.48,1,77
+1642,Refugee Village,13,5,77542,0.56,0,46
+1643,Refugee Village,20,6,36483,0.25,1,59
+1644,Refugee Village,16,10,46830,0.08,1,40
+1645,Refugee Village,18,8,59871,0.07,1,100
+1646,Peri-Urban,10,7,74843,0.85,0,6
+1647,Urban Informal,23,6,50781,0.28,1,100
+1648,Urban Informal,8,10,40049,0.34,0,56
+1649,Urban Informal,18,3,64538,0.29,0,70
+1650,Urban Informal,21,11,42156,0.2,0,87
+1651,Refugee Village,1,3,16979,0.8,1,8
+1652,Urban Informal,23,10,30649,0.49,1,76
+1653,Urban Informal,8,6,68857,0.58,1,15
+1654,Urban Informal,6,11,24886,0.68,0,40
+1655,Urban Informal,5,7,29733,0.38,0,27
+1656,Refugee Village,15,5,35659,0.43,0,23
+1657,Refugee Village,22,11,57076,0.39,1,62
+1658,Refugee Village,15,11,31133,0.1,1,39
+1659,Urban Informal,2,6,27727,0.48,0,50
+1660,Urban Informal,1,6,27764,0.57,0,37
+1661,Refugee Village,23,10,31245,0.46,0,53
+1662,Peri-Urban,23,4,69570,0.26,0,41
+1663,Urban Informal,11,11,58266,0.57,0,100
+1664,Refugee Village,10,8,34005,0.13,1,5
+1665,Refugee Village,18,11,41734,0.45,1,92
+1666,Refugee Village,18,10,35816,0.4,1,52
+1667,Refugee Village,17,9,31884,0.44,0,100
+1668,Refugee Village,8,3,20439,0.33,0,13
+1669,Refugee Village,15,5,84051,0.29,0,100
+1670,Refugee Village,8,4,13778,0.77,0,60
+1671,Refugee Village,17,7,75777,0.16,0,41
+1672,Peri-Urban,12,7,32019,0.15,0,100
+1673,Refugee Village,8,7,28220,0.55,0,52
+1674,Urban Informal,14,6,68653,0.31,1,64
+1675,Urban Informal,4,7,33003,0.41,0,49
+1676,Peri-Urban,1,5,39197,0.49,0,52
+1677,Refugee Village,1,3,21140,0.75,1,26
+1678,Refugee Village,19,7,41329,0.44,0,62
+1679,Peri-Urban,16,11,29679,0.38,1,91
+1680,Peri-Urban,14,11,42354,0.48,1,83
+1681,Peri-Urban,21,6,34194,0.56,0,100
+1682,Refugee Village,16,5,32425,0.29,1,100
+1683,Refugee Village,5,3,40157,0.11,0,27
+1684,Urban Informal,9,4,22687,0.09,0,89
+1685,Peri-Urban,2,10,41050,0.31,0,43
+1686,Urban Informal,18,3,35373,0.53,1,60
+1687,Urban Informal,6,10,41688,0.52,0,52
+1688,Refugee Village,9,9,55726,0.29,0,56
+1689,Urban Informal,1,10,20818,0.69,1,44
+1690,Refugee Village,9,8,46274,0.59,0,75
+1691,Refugee Village,16,11,41563,0.38,1,66
+1692,Urban Informal,13,5,51409,0.11,1,65
+1693,Urban Informal,9,6,21316,0.93,1,78
+1694,Refugee Village,21,8,32839,0.32,1,56
+1695,Refugee Village,13,10,58910,0.1,1,36
+1696,Urban Informal,9,7,58952,0.85,1,21
+1697,Refugee Village,11,5,32324,0.07,0,100
+1698,Urban Informal,4,8,34439,0.67,1,38
+1699,Refugee Village,2,6,21065,0.8,0,9
+1700,Urban Informal,6,11,14772,0.68,0,50
+1701,Urban Informal,14,5,38116,0.44,1,74
+1702,Refugee Village,4,6,18916,0.77,0,28
+1703,Refugee Village,6,9,16018,0.9,0,50
+1704,Refugee Village,19,9,41265,0.32,1,56
+1705,Refugee Village,6,6,18851,0.71,0,92
+1706,Peri-Urban,2,8,31374,0.35,1,47
+1707,Refugee Village,18,5,52430,0.56,1,75
+1708,Peri-Urban,13,8,49490,0.48,1,72
+1709,Refugee Village,9,4,106302,0.32,0,40
+1710,Urban Informal,23,10,40978,0.55,1,92
+1711,Urban Informal,19,4,53017,0.37,1,57
+1712,Urban Informal,13,9,75181,0.53,0,61
+1713,Urban Informal,11,11,61881,0.4,1,100
+1714,Urban Informal,1,3,35077,0.41,0,27
+1715,Refugee Village,24,10,55425,0.23,1,74
+1716,Peri-Urban,22,9,36916,0.33,1,41
+1717,Peri-Urban,7,8,20730,0.76,1,22
+1718,Peri-Urban,21,8,44639,0.2,1,33
+1719,Refugee Village,15,8,45455,0.34,1,31
+1720,Urban Informal,1,11,24521,0.39,0,47
+1721,Peri-Urban,12,4,94379,0.47,1,100
+1722,Refugee Village,7,3,38241,0.47,1,31
+1723,Refugee Village,15,8,52045,0.07,0,58
+1724,Urban Informal,21,10,92920,0.12,1,38
+1725,Urban Informal,19,5,41900,0.06,1,61
+1726,Peri-Urban,1,3,40911,0.36,0,49
+1727,Refugee Village,17,11,51021,0.09,1,100
+1728,Urban Informal,17,3,32742,0.09,1,88
+1729,Refugee Village,3,5,86947,0.22,1,89
+1730,Refugee Village,12,10,49474,0.5,1,100
+1731,Refugee Village,6,5,44620,0.46,0,48
+1732,Peri-Urban,11,6,92450,0.56,0,77
+1733,Urban Informal,3,10,21124,0.38,0,27
+1734,Urban Informal,8,3,32790,0.6,1,47
+1735,Refugee Village,14,8,68964,0.36,0,100
+1736,Peri-Urban,14,3,55023,0.28,1,26
+1737,Refugee Village,10,3,23537,0.41,0,83
+1738,Peri-Urban,2,10,36847,0.26,1,38
+1739,Urban Informal,14,6,30001,0.25,0,100
+1740,Refugee Village,9,3,39588,0.71,0,90
+1741,Urban Informal,3,9,25660,0.67,0,50
+1742,Refugee Village,21,7,58598,0.14,0,95
+1743,Urban Informal,8,7,38288,0.21,1,46
+1744,Urban Informal,16,3,58131,0.17,0,100
+1745,Refugee Village,2,8,65316,0.23,0,95
+1746,Peri-Urban,6,11,57602,0.15,0,75
+1747,Refugee Village,21,11,31809,0.5,1,88
+1748,Urban Informal,12,10,33513,0.19,0,82
+1749,Peri-Urban,5,7,19396,0.2,1,81
+1750,Urban Informal,2,3,25641,0.42,0,22
+1751,Refugee Village,16,11,43114,0.05,1,100
+1752,Peri-Urban,5,3,49798,0.61,0,51
+1753,Urban Informal,15,10,38744,0.41,1,36
+1754,Refugee Village,12,7,44520,0.14,1,65
+1755,Refugee Village,4,5,23724,0.66,0,28
+1756,Urban Informal,15,9,44098,0.23,1,55
+1757,Urban Informal,11,9,54501,0.08,0,44
+1758,Urban Informal,16,11,25584,0.09,1,77
+1759,Peri-Urban,23,9,31949,0.17,1,51
+1760,Urban Informal,6,5,17129,0.32,1,32
+1761,Refugee Village,14,3,32473,0.32,1,98
+1762,Refugee Village,18,10,48667,0.4,1,100
+1763,Refugee Village,12,5,38730,0.35,1,90
+1764,Urban Informal,11,10,61221,0.11,0,100
+1765,Refugee Village,13,10,64652,0.12,0,92
+1766,Urban Informal,21,7,41368,0.5,1,63
+1767,Urban Informal,23,3,110864,0.33,1,97
+1768,Peri-Urban,11,9,49483,0.5,0,86
+1769,Refugee Village,23,7,42879,0.23,1,61
+1770,Peri-Urban,16,10,126965,0.36,1,28
+1771,Refugee Village,15,11,40173,0.31,0,100
+1772,Peri-Urban,21,9,87087,0.2,1,29
+1773,Refugee Village,15,9,33091,0.28,1,87
+1774,Refugee Village,4,3,21320,0.74,0,31
+1775,Urban Informal,11,6,37452,0.14,1,77
+1776,Refugee Village,19,4,58354,0.2,1,73
+1777,Refugee Village,15,4,44775,0.46,1,28
+1778,Urban Informal,4,4,37513,0.5,0,22
+1779,Urban Informal,21,6,41430,0.22,1,76
+1780,Urban Informal,13,3,31592,0.2,0,100
+1781,Urban Informal,22,6,32956,0.14,0,100
+1782,Urban Informal,19,4,40511,0.4,1,78
+1783,Refugee Village,2,7,86966,0.08,0,89
+1784,Refugee Village,14,5,36957,0.56,0,61
+1785,Refugee Village,4,10,19622,0.84,1,19
+1786,Peri-Urban,16,6,74659,0.24,1,55
+1787,Urban Informal,21,3,34453,0.35,1,86
+1788,Urban Informal,20,3,57382,0.46,1,67
+1789,Urban Informal,14,5,27285,0.28,1,49
+1790,Peri-Urban,15,11,37879,0.26,1,85
+1791,Refugee Village,3,9,15877,0.83,0,29
+1792,Urban Informal,8,4,31138,0.06,1,37
+1793,Urban Informal,16,11,47108,0.52,0,51
+1794,Urban Informal,10,4,29471,0.18,0,43
+1795,Refugee Village,4,5,15699,0.91,0,27
+1796,Peri-Urban,18,4,45493,0.37,0,99
+1797,Peri-Urban,2,5,42785,0.21,0,67
+1798,Urban Informal,17,8,57476,0.5,1,86
+1799,Urban Informal,13,11,25996,0.04,1,100
+1800,Peri-Urban,4,11,38960,0.53,0,58
+1801,Urban Informal,11,9,48982,0.34,1,100
+1802,Refugee Village,7,5,22752,0.37,0,40
+1803,Urban Informal,12,6,45305,0.36,1,60
+1804,Urban Informal,10,8,21374,0.07,0,43
+1805,Urban Informal,7,7,22901,0.15,1,13
+1806,Urban Informal,13,4,27571,0.1,1,54
+1807,Peri-Urban,7,8,18571,0.22,0,42
+1808,Peri-Urban,24,5,50555,0.28,1,91
+1809,Urban Informal,17,10,36490,0.44,1,100
+1810,Refugee Village,10,4,44748,0.86,0,65
+1811,Peri-Urban,10,3,54119,0.8,1,14
+1812,Peri-Urban,24,11,37760,0.14,0,100
+1813,Refugee Village,4,5,23221,0.66,0,25
+1814,Peri-Urban,20,3,39040,0.14,1,95
+1815,Peri-Urban,4,9,41535,0.28,1,44
+1816,Urban Informal,22,7,53835,0.3,0,100
+1817,Urban Informal,7,7,22738,0.11,0,42
+1818,Refugee Village,22,3,55985,0.15,1,97
+1819,Refugee Village,1,11,19780,0.58,0,8
+1820,Refugee Village,12,9,55053,0.28,0,100
+1821,Peri-Urban,24,10,75083,0.27,1,53
+1822,Refugee Village,13,11,80934,0.04,0,35
+1823,Refugee Village,10,8,40349,0.27,1,18
+1824,Refugee Village,15,7,52877,0.5,0,94
+1825,Urban Informal,13,8,47874,0.12,1,75
+1826,Peri-Urban,23,4,46136,0.25,1,75
+1827,Refugee Village,22,6,29585,0.04,0,100
+1828,Refugee Village,22,5,41031,0.29,0,100
+1829,Urban Informal,21,9,39635,0.04,1,70
+1830,Urban Informal,22,11,105460,0.47,1,41
+1831,Refugee Village,9,7,24408,0.79,0,81
+1832,Urban Informal,9,8,29535,0.76,0,87
+1833,Refugee Village,15,4,40782,0.19,0,88
+1834,Refugee Village,10,5,34279,0.8,0,62
+1835,Urban Informal,24,5,62762,0.32,1,55
+1836,Urban Informal,10,11,17608,0.39,1,77
+1837,Peri-Urban,8,9,28550,0.61,0,62
+1838,Refugee Village,24,10,59389,0.04,0,86
+1839,Urban Informal,16,11,39947,0.11,1,27
+1840,Urban Informal,17,8,35153,0.43,0,100
+1841,Refugee Village,5,6,35394,0.27,1,60
+1842,Urban Informal,4,3,21702,0.51,0,41
+1843,Refugee Village,18,10,31131,0.24,1,80
+1844,Peri-Urban,24,9,64128,0.49,0,89
+1845,Refugee Village,19,4,59111,0.55,1,78
+1846,Urban Informal,4,10,31139,0.56,0,36
+1847,Refugee Village,7,7,102039,0.29,1,57
+1848,Peri-Urban,10,9,45992,0.22,0,90
+1849,Urban Informal,18,6,69597,0.29,0,39
+1850,Urban Informal,19,7,51225,0.04,0,50
+1851,Refugee Village,4,10,14716,0.68,0,8
+1852,Urban Informal,10,3,17388,0.55,0,67
+1853,Refugee Village,1,3,18086,0.83,1,31
+1854,Peri-Urban,23,6,30317,0.57,0,100
+1855,Refugee Village,18,5,35123,0.14,1,88
+1856,Refugee Village,5,4,60254,0.28,0,51
+1857,Refugee Village,15,5,63466,0.09,1,100
+1858,Urban Informal,17,3,46803,0.53,1,44
+1859,Urban Informal,3,3,35702,0.38,1,36
+1860,Refugee Village,12,8,69796,0.47,1,76
+1861,Urban Informal,2,7,26523,0.43,1,33
+1862,Urban Informal,1,10,32397,0.68,0,28
+1863,Urban Informal,23,4,38771,0.28,1,95
+1864,Urban Informal,21,6,52008,0.21,1,55
+1865,Urban Informal,17,10,36706,0.35,0,82
+1866,Urban Informal,22,8,58136,0.28,1,83
+1867,Refugee Village,16,3,22869,0.28,0,100
+1868,Refugee Village,5,6,42323,0.89,0,45
+1869,Peri-Urban,15,3,58347,0.56,1,100
+1870,Peri-Urban,3,4,36234,0.28,1,54
+1871,Refugee Village,7,7,87223,0.73,0,54
+1872,Refugee Village,11,10,69638,0.4,1,100
+1873,Urban Informal,10,10,63348,0.2,0,57
+1874,Urban Informal,9,5,71655,0.1,0,91
+1875,Refugee Village,14,6,66276,0.4,1,100
+1876,Refugee Village,13,8,50549,0.43,1,82
+1877,Urban Informal,2,5,28111,0.67,0,49
+1878,Urban Informal,3,4,22401,0.62,1,40
+1879,Refugee Village,7,8,30626,0.13,0,32
+1880,Refugee Village,21,7,32476,0.19,1,100
+1881,Refugee Village,18,7,40143,0.4,1,61
+1882,Urban Informal,3,7,29481,0.36,0,31
+1883,Refugee Village,10,7,60904,0.1,0,22
+1884,Refugee Village,22,5,75580,0.21,0,53
+1885,Urban Informal,7,9,23459,0.74,1,33
+1886,Refugee Village,9,8,12303,0.42,0,85
+1887,Urban Informal,17,6,22736,0.38,0,100
+1888,Refugee Village,11,4,31928,0.34,1,100
+1889,Refugee Village,7,11,12349,0.07,1,77
+1890,Refugee Village,24,3,23066,0.56,1,54
+1891,Urban Informal,14,6,80429,0.05,0,100
+1892,Peri-Urban,19,3,62093,0.55,0,37
+1893,Peri-Urban,4,8,38503,0.23,0,45
+1894,Refugee Village,6,6,15130,0.92,1,58
+1895,Urban Informal,10,7,27767,0.15,0,14
+1896,Refugee Village,7,7,12117,0.49,0,71
+1897,Refugee Village,13,11,98119,0.12,0,65
+1898,Peri-Urban,14,3,41451,0.06,0,93
+1899,Refugee Village,4,4,14665,0.71,1,21
+1900,Refugee Village,8,8,22895,0.24,1,21
+1901,Refugee Village,5,7,13580,0.58,0,71
+1902,Refugee Village,1,9,21846,0.85,0,11
+1903,Refugee Village,4,5,20611,0.75,0,12
+1904,Urban Informal,3,5,30067,0.46,0,51
+1905,Urban Informal,9,4,15278,0.44,1,61
+1906,Peri-Urban,8,5,31024,0.61,0,65
+1907,Peri-Urban,1,3,33122,0.52,0,46
+1908,Refugee Village,6,7,56617,0.81,1,91
+1909,Refugee Village,9,7,22485,0.34,1,84
+1910,Refugee Village,7,9,22216,0.67,0,69
+1911,Urban Informal,4,6,33376,0.57,0,30
+1912,Refugee Village,13,5,46237,0.43,1,57
+1913,Urban Informal,17,3,38199,0.29,1,79
+1914,Urban Informal,2,10,33824,0.45,0,39
+1915,Urban Informal,5,5,26993,0.72,0,18
+1916,Urban Informal,12,4,65934,0.36,1,100
+1917,Refugee Village,21,6,44839,0.04,1,76
+1918,Peri-Urban,8,5,73870,0.23,0,44
+1919,Urban Informal,6,3,27426,0.78,1,31
+1920,Refugee Village,8,5,77557,0.3,0,59
+1921,Peri-Urban,18,4,73456,0.43,1,40
+1922,Urban Informal,3,10,33444,0.67,0,54
+1923,Peri-Urban,22,8,70450,0.31,0,31
+1924,Urban Informal,12,11,26935,0.07,1,87
+1925,Urban Informal,3,10,32879,0.57,0,30
+1926,Refugee Village,22,5,45787,0.55,1,38
+1927,Refugee Village,6,7,13230,0.85,0,70
+1928,Urban Informal,2,9,36112,0.38,1,27
+1929,Urban Informal,23,7,102259,0.28,0,92
+1930,Refugee Village,12,10,23964,0.4,1,100
+1931,Refugee Village,2,7,69950,0.14,0,83
+1932,Peri-Urban,6,3,42305,0.56,0,84
+1933,Peri-Urban,17,7,59142,0.06,0,100
+1934,Urban Informal,3,6,20539,0.67,0,23
+1935,Refugee Village,2,8,22419,0.9,0,31
+1936,Refugee Village,23,5,25135,0.56,0,97
+1937,Refugee Village,20,7,41467,0.04,0,58
+1938,Peri-Urban,8,4,25269,0.71,1,29
+1939,Refugee Village,22,8,98034,0.34,1,100
+1940,Urban Informal,12,8,31701,0.26,0,100
+1941,Refugee Village,4,7,22340,0.58,0,30
+1942,Urban Informal,5,8,12556,0.42,0,45
+1943,Urban Informal,13,9,34683,0.22,1,100
+1944,Peri-Urban,15,7,37831,0.19,0,91
+1945,Refugee Village,23,3,47947,0.43,1,96
+1946,Refugee Village,16,10,54630,0.41,1,100
+1947,Refugee Village,10,6,65026,0.58,0,61
+1948,Peri-Urban,23,11,43049,0.53,1,72
+1949,Peri-Urban,16,8,100799,0.22,1,89
+1950,Urban Informal,12,3,81690,0.16,0,85
+1951,Urban Informal,17,5,43589,0.38,0,94
+1952,Urban Informal,16,5,74800,0.14,1,72
+1953,Refugee Village,12,6,52841,0.2,0,71
+1954,Peri-Urban,8,8,13799,0.25,1,92
+1955,Urban Informal,20,9,55274,0.07,0,37
+1956,Refugee Village,3,6,15069,0.72,0,20
+1957,Urban Informal,16,8,56061,0.17,1,64
+1958,Refugee Village,13,3,47735,0.29,1,100
+1959,Refugee Village,23,10,30086,0.05,1,48
+1960,Urban Informal,19,9,39351,0.41,1,48
+1961,Refugee Village,8,11,66406,0.35,0,11
+1962,Urban Informal,22,5,51657,0.43,1,88
+1963,Refugee Village,5,4,18220,0.42,0,26
+1964,Refugee Village,20,3,53821,0.14,1,77
+1965,Refugee Village,8,5,31981,0.51,0,45
+1966,Refugee Village,24,7,51221,0.1,1,100
+1967,Urban Informal,12,4,112009,0.27,0,80
+1968,Refugee Village,1,5,19263,0.78,1,23
+1969,Urban Informal,21,6,34616,0.52,1,81
+1970,Urban Informal,20,9,57804,0.06,1,100
+1971,Urban Informal,6,5,59502,0.67,0,60
+1972,Peri-Urban,22,11,36882,0.13,1,100
+1973,Urban Informal,18,10,36143,0.2,1,100
+1974,Refugee Village,8,6,17359,0.42,0,8
+1975,Refugee Village,7,3,37852,0.87,1,64
+1976,Refugee Village,1,3,21951,0.64,0,31
+1977,Urban Informal,21,3,50627,0.08,1,88
+1978,Refugee Village,16,3,82724,0.2,1,57
+1979,Urban Informal,12,10,55144,0.08,0,56
+1980,Urban Informal,6,5,15011,0.17,0,88
+1981,Refugee Village,20,8,39952,0.34,0,53
+1982,Urban Informal,2,5,30974,0.69,0,46
+1983,Refugee Village,14,7,33717,0.05,1,38
+1984,Refugee Village,4,9,15363,0.7,0,20
+1985,Urban Informal,1,4,33846,0.38,0,49
+1986,Urban Informal,23,8,34655,0.1,1,100
+1987,Urban Informal,18,8,49782,0.17,0,100
+1988,Urban Informal,13,5,61052,0.38,1,54
+1989,Refugee Village,2,8,18508,0.8,1,31
+1990,Peri-Urban,9,7,16049,0.5,0,71
+1991,Urban Informal,21,4,42188,0.1,0,85
+1992,Urban Informal,2,11,25615,0.54,1,46
+1993,Refugee Village,9,10,74786,0.33,0,91
+1994,Urban Informal,1,5,36016,0.46,1,40
+1995,Refugee Village,11,10,35825,0.47,1,100
+1996,Refugee Village,3,11,15755,0.63,0,29
+1997,Peri-Urban,20,5,129323,0.19,1,94
+1998,Refugee Village,23,5,38825,0.17,1,35
+1999,Peri-Urban,4,4,37852,0.4,0,52
+2000,Urban Informal,18,10,22900,0.12,0,100
